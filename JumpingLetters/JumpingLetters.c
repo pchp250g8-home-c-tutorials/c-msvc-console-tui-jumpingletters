@@ -27,6 +27,7 @@ int main(int argc, char* argv[])
             thrd_sleep(&(struct timespec) { .tv_nsec = 5'000'000 }, NULL);
         }
     }
+    mvprintw(10, 10, "%s", szLine);
     getch();
     endwin();
     return 0;
